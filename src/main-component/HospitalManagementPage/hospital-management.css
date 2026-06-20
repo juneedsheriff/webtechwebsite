@@ -1,0 +1,434 @@
+/* Hospital Management System — page-specific styles */
+
+.hms-page .wdev-intro__title,
+.hms-page .wdev-section-head__title--dark {
+  color: #0f172a;
+}
+
+/* Shared icons */
+.hms-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hms-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Advantages */
+.hms-stats {
+  padding: 96px 0;
+  background: #f8fafc;
+}
+
+.hms-stats__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #64748b;
+  margin: 16px 0 0;
+}
+
+.hms-stats__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.hms-stats__item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 20px 24px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e8edf4;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.hms-stats__icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  color: #2563eb;
+}
+
+.hms-stats__icon .hms-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.hms-stats__item p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #334155;
+}
+
+/* How It Works */
+.hms-how {
+  padding: 96px 0;
+  background: #fff;
+}
+
+.hms-how__banner-wrap {
+  margin: 48px auto 56px;
+  max-width: 960px;
+}
+
+.hms-how__banner {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.12);
+  border: 1px solid #e8edf4;
+}
+
+.hms-how__steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.hms-how__step {
+  display: flex;
+  gap: 20px;
+  padding: 28px 24px;
+  background: #f8fafc;
+  border-radius: 14px;
+  border: 1px solid #e8edf4;
+}
+
+.hms-how__step-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.12) 0%, rgba(124, 58, 237, 0.12) 100%);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: #2563eb;
+}
+
+.hms-how__step-num {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #7c3aed;
+  margin-bottom: 4px;
+}
+
+.hms-how__step-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 8px;
+}
+
+.hms-how__step-text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #64748b;
+  margin: 0;
+}
+
+/* User Roles */
+.hms-roles {
+  padding: 96px 0;
+  background: var(--wdev-navy-mid, #0a0e1e);
+}
+
+.hms-roles__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 16px 0 0;
+}
+
+.hms-roles__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.hms-roles-card {
+  padding: 32px 28px;
+  border-radius: 16px;
+  background: var(--wdev-navy-card, #0d1225);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hms-roles-card__icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  color: #60a5fa;
+  margin-bottom: 16px;
+}
+
+.hms-roles-card__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+.hms-roles-card__intro {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #94a3b8;
+  margin: 0 0 16px;
+}
+
+.hms-roles-card__list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hms-roles-card__list li {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #cbd5e1;
+  margin-bottom: 6px;
+}
+
+.hms-roles-card__list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Modules */
+.hms-modules {
+  padding: 96px 0;
+  background: #f8fafc;
+}
+
+.hms-modules__lead {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #64748b;
+  margin: 12px 0 0;
+}
+
+.hms-modules__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.hms-modules__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 1.5px solid #e2e8f0;
+  background: #fff;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hms-modules__tab-icon .hms-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.hms-modules__tab--active .hms-modules__tab-icon {
+  color: #fff;
+}
+
+.hms-modules__tab:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.hms-modules__tab--active {
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
+}
+
+.hms-modules__panel {
+  background: #fff;
+  border-radius: 20px;
+  border: 1px solid #e8edf4;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
+  padding: 36px 32px;
+}
+
+.hms-modules__panel-head {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.hms-modules__panel-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(124, 58, 237, 0.1) 100%);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: #2563eb;
+}
+
+.hms-modules__panel-head h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 10px;
+}
+
+.hms-modules__panel-head p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #64748b;
+  margin: 0;
+}
+
+.hms-modules__features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.hms-module-feature {
+  padding: 20px 22px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1px solid #e8edf4;
+}
+
+.hms-module-feature__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.hms-module-feature__icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  color: #2563eb;
+}
+
+.hms-module-feature__icon .hms-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.hms-module-feature__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.hms-module-feature__desc {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #64748b;
+  margin: 0 0 10px;
+}
+
+.hms-module-feature__sub {
+  margin-top: 12px;
+}
+
+.hms-module-feature__sub h5 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #334155;
+  margin: 0 0 6px;
+}
+
+.hms-module-feature__list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hms-module-feature__list li {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.hms-cta {
+  padding-bottom: 96px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .hms-how__steps,
+  .hms-roles__grid,
+  .hms-modules__features {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .hms-stats,
+  .hms-how,
+  .hms-roles,
+  .hms-modules {
+    padding: 72px 0;
+  }
+
+  .hms-modules__panel {
+    padding: 24px 18px;
+  }
+
+  .hms-modules__tabs {
+    gap: 8px;
+  }
+
+  .hms-modules__tab {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}

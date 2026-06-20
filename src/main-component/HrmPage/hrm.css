@@ -1,0 +1,219 @@
+/* HRM Software — page-specific overrides (base: web-development.css + hospital-management.css) */
+
+.hrm-page .wdev-intro__title,
+.hrm-page .wdev-section-head__title--dark {
+  color: #0f172a;
+}
+
+/* Image placeholders */
+.hrm-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--wdev-radius-sm, 16px);
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 8px,
+      rgba(148, 163, 184, 0.08) 8px,
+      rgba(148, 163, 184, 0.08) 9px
+    ),
+    linear-gradient(160deg, #f1f5f9 0%, #e2e8f0 100%);
+  border: 2px dashed #cbd5e1;
+  min-height: 200px;
+}
+
+.hrm-placeholder__frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.hrm-placeholder__icon {
+  color: #94a3b8;
+  display: flex;
+}
+
+.hrm-placeholder__icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.hrm-placeholder__label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.hrm-placeholder__hint {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #94a3b8;
+  max-width: 260px;
+}
+
+.hrm-placeholder--phone {
+  aspect-ratio: 9 / 16;
+  max-width: 260px;
+  min-height: 360px;
+  margin-inline: auto;
+}
+
+.hrm-placeholder--devices,
+.hrm-placeholder--wide {
+  width: 100%;
+  min-height: 280px;
+}
+
+.hrm-placeholder--devices .hrm-placeholder__icon svg {
+  width: 72px;
+  height: 72px;
+}
+
+/* How It Works */
+.hrm-how__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #64748b;
+  margin: 16px 0 0;
+}
+
+.hrm-how__visual-wrap {
+  max-width: 960px;
+  margin: 0 auto 56px;
+}
+
+.hrm-how__placeholder {
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.08);
+}
+
+/* Admin & Employee Panels */
+.hrm-panels {
+  padding: 96px 0;
+  background: var(--wdev-navy-mid, #0a0e1e);
+}
+
+.hrm-panels__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 16px 0 0;
+}
+
+.hrm-panels__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  margin-top: 56px;
+}
+
+.hrm-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hrm-panel--reverse .hrm-panel__visual {
+  order: 2;
+}
+
+.hrm-panel--reverse .hrm-panel__content {
+  order: 1;
+}
+
+.hrm-panel__visual {
+  display: flex;
+  justify-content: center;
+}
+
+.hrm-panel__placeholder {
+  width: 100%;
+  max-width: 420px;
+}
+
+.hrm-panel__title {
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 14px;
+}
+
+.hrm-panel__desc {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 0 0 28px;
+}
+
+.hrm-panel__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 28px;
+}
+
+.hrm-panel__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hrm-panel__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.hrm-panel__dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+}
+
+.hrm-cta {
+  padding-bottom: 96px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .hrm-panel {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hrm-panel--reverse .hrm-panel__visual,
+  .hrm-panel--reverse .hrm-panel__content {
+    order: unset;
+  }
+
+  .hrm-panel__visual {
+    order: -1;
+  }
+
+  .hrm-panel__features {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .hrm-panels {
+    padding: 72px 0;
+  }
+
+  .hrm-panels__stack {
+    gap: 56px;
+  }
+}

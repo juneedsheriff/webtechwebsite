@@ -1,0 +1,134 @@
+/* Online Exam Software — minimal overrides on top of web-development.css */
+
+.oes-hero-eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0 0 12px;
+}
+
+.oes-section-lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 16px 0 0;
+}
+
+.oes-section-lead--dark {
+  color: #64748b;
+}
+
+.oes-platform-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.oes-platform-card {
+  align-items: flex-start;
+  text-align: left;
+  padding: 28px 22px;
+}
+
+.oes-platform-card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 10px;
+}
+
+.oes-platform-card__desc {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.oes-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.oes-advantage-card {
+  height: auto;
+  text-align: left;
+  padding: 22px 24px;
+}
+
+.oes-advantage-card__text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #334155;
+  margin: 0;
+}
+
+.oes-process-timeline {
+  margin-top: 8px;
+}
+
+.oes-modules__tabs {
+  max-width: 100%;
+}
+
+.oes-module-feature__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.oes-module-feature__icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: #2563eb;
+}
+
+.oes-module-feature__title {
+  margin: 0;
+}
+
+.oes-module-feature .hms-module-feature__desc {
+  margin-top: 0;
+}
+
+@media (max-width: 1199px) {
+  .oes-platform-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .oes-process-timeline {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 28px;
+  }
+
+  .oes-process-timeline .wdev-process__line {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .oes-advantages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .oes-process-timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .oes-platform-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .oes-process-timeline {
+    grid-template-columns: 1fr;
+  }
+}

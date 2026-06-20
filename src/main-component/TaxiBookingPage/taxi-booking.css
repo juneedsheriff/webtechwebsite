@@ -1,0 +1,290 @@
+/* Taxi Booking App — page-specific overrides (base: web-development.css) */
+
+.tb-page .wdev-intro__title,
+.tb-page .wdev-section-head__title--dark {
+  color: #0f172a;
+}
+
+/* Image placeholders */
+.tb-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--wdev-radius-sm, 16px);
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 8px,
+      rgba(148, 163, 184, 0.08) 8px,
+      rgba(148, 163, 184, 0.08) 9px
+    ),
+    linear-gradient(160deg, #f1f5f9 0%, #e2e8f0 100%);
+  border: 2px dashed #cbd5e1;
+  min-height: 200px;
+}
+
+.tb-placeholder__frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.tb-placeholder__icon {
+  color: #94a3b8;
+  display: flex;
+}
+
+.tb-placeholder__icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.tb-placeholder__label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #475569;
+}
+
+.tb-placeholder__hint {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #94a3b8;
+  max-width: 260px;
+}
+
+.tb-placeholder--phone {
+  aspect-ratio: 9 / 16;
+  max-width: 260px;
+  min-height: 360px;
+  margin-inline: auto;
+}
+
+.tb-placeholder--devices,
+.tb-placeholder--wide {
+  width: 100%;
+  min-height: 280px;
+}
+
+.tb-placeholder--devices .tb-placeholder__icon svg {
+  width: 72px;
+  height: 72px;
+}
+
+/* How It Works */
+.tb-how__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #64748b;
+  margin: 16px 0 0;
+}
+
+.tb-how__visual-wrap {
+  max-width: 960px;
+  margin: 0 auto 56px;
+}
+
+.tb-how__placeholder {
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.08);
+}
+
+/* Customer App */
+.tb-customer {
+  padding: 96px 0;
+  background: #fff;
+}
+
+.tb-customer__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #64748b;
+  margin: 16px 0 0;
+}
+
+.tb-customer__layout {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-top: 56px;
+}
+
+.tb-customer__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tb-customer__list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.tb-customer__list--right li {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.tb-customer__dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--wdev-gradient, linear-gradient(135deg, #2563eb 0%, #7c3aed 100%));
+}
+
+.tb-customer__center {
+  flex-shrink: 0;
+}
+
+/* Admin & Driver Panels */
+.tb-panels {
+  padding: 96px 0;
+  background: var(--wdev-navy-mid, #0a0e1e);
+}
+
+.tb-panels__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 16px 0 0;
+}
+
+.tb-panels__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  margin-top: 56px;
+}
+
+.tb-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.tb-panel--reverse .tb-panel__visual {
+  order: 2;
+}
+
+.tb-panel--reverse .tb-panel__content {
+  order: 1;
+}
+
+.tb-panel__visual {
+  display: flex;
+  justify-content: center;
+}
+
+.tb-panel__placeholder {
+  width: 100%;
+  max-width: 420px;
+}
+
+.tb-panel__title {
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 14px;
+}
+
+.tb-panel__desc {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 0 0 28px;
+}
+
+.tb-panel__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 28px;
+}
+
+.tb-panel__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tb-panel__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #cbd5e1;
+}
+
+.tb-panel__dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+}
+
+.tb-cta {
+  padding-bottom: 96px;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .tb-customer__layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .tb-customer__center {
+    order: -1;
+  }
+
+  .tb-customer__list--right li {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .tb-panel {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .tb-panel--reverse .tb-panel__visual,
+  .tb-panel--reverse .tb-panel__content {
+    order: unset;
+  }
+
+  .tb-panel__visual {
+    order: -1;
+  }
+
+  .tb-panel__features {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .tb-customer,
+  .tb-panels {
+    padding: 72px 0;
+  }
+
+  .tb-panels__stack {
+    gap: 56px;
+  }
+}

@@ -1,0 +1,83 @@
+/* Website Design — page-specific overrides (shared layout: web-development.css) */
+
+.wdesign-services {
+  padding: 96px 0;
+  background: #f8fafc;
+}
+
+.wdesign-services__desc {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #64748b;
+  margin: 12px 0 0;
+}
+
+.wdesign-services__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.wdesign-service-card {
+  padding: 28px 22px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid #e8edf4;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  height: 100%;
+}
+
+.wdesign-service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(37, 99, 235, 0.25);
+  box-shadow: 0 12px 32px rgba(37, 99, 235, 0.1);
+}
+
+.wdesign-service-card__icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.08);
+  color: #2563eb;
+  margin-bottom: 16px;
+}
+
+.wdesign-service-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.wdesign-service-card__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 8px;
+  line-height: 1.35;
+}
+
+.wdesign-service-card__desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #64748b;
+  margin: 0;
+}
+
+@media (max-width: 1199px) {
+  .wdesign-services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .wdesign-services {
+    padding: 72px 0;
+  }
+
+  .wdesign-services__grid {
+    grid-template-columns: 1fr;
+  }
+}

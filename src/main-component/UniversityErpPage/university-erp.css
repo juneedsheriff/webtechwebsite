@@ -1,0 +1,135 @@
+/* University ERP — minimal overrides on top of web-development.css */
+
+.uerp-hero-eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0 0 12px;
+}
+
+.uerp-section-lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 16px 0 0;
+}
+
+.uerp-section-lead--dark {
+  color: #64748b;
+}
+
+.uerp-platform-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.uerp-platform-card {
+  align-items: flex-start;
+  text-align: left;
+  padding: 28px 22px;
+}
+
+.uerp-platform-card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 10px;
+}
+
+.uerp-platform-card__desc {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.uerp-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.uerp-advantage-card {
+  height: auto;
+  text-align: left;
+  padding: 22px 24px;
+}
+
+.uerp-advantage-card__text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #334155;
+  margin: 0;
+}
+
+.uerp-process-timeline {
+  margin-top: 8px;
+}
+
+.uerp-modules__tabs {
+  max-width: 100%;
+}
+
+/* Module feature icons */
+.uerp-module-feature__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.uerp-module-feature__icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: #2563eb;
+}
+
+.uerp-module-feature__title {
+  margin: 0;
+}
+
+.uerp-module-feature .hms-module-feature__desc {
+  margin-top: 0;
+}
+
+@media (max-width: 1199px) {
+  .uerp-platform-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .uerp-process-timeline {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 28px;
+  }
+
+  .uerp-process-timeline .wdev-process__line {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .uerp-advantages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .uerp-process-timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .uerp-platform-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .uerp-process-timeline {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,159 @@
+/* E-Commerce App — minimal overrides on top of web-development.css */
+
+.eca-hero-eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0 0 12px;
+}
+
+.eca-section-lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 16px 0 0;
+}
+
+.eca-section-lead--dark {
+  color: #64748b;
+}
+
+.eca-platform-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.eca-platform-card {
+  align-items: flex-start;
+  text-align: left;
+  padding: 28px 22px;
+}
+
+.eca-platform-card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0 0 10px;
+}
+
+.eca-platform-card__desc {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.eca-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.eca-advantage-card {
+  height: auto;
+  text-align: left;
+  padding: 22px 24px;
+}
+
+.eca-advantage-card__text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #334155;
+  margin: 0;
+}
+
+.eca-process-timeline {
+  margin-top: 8px;
+}
+
+.eca-industries {
+  margin-top: 56px;
+  text-align: center;
+}
+
+.eca-industries__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 20px;
+}
+
+.eca-industries__grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.eca-industries__tag {
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(37, 99, 235, 0.15);
+  border: 1px solid rgba(37, 99, 235, 0.3);
+}
+
+.eca-module-feature__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.eca-module-feature__icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: #2563eb;
+}
+
+.eca-module-feature__title {
+  margin: 0;
+}
+
+.eca-module-feature .hms-module-feature__desc {
+  margin-top: 0;
+}
+
+@media (max-width: 1199px) {
+  .eca-platform-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .eca-process-timeline {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 28px;
+  }
+
+  .eca-process-timeline .wdev-process__line {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .eca-advantages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .eca-process-timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .eca-platform-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .eca-process-timeline {
+    grid-template-columns: 1fr;
+  }
+}

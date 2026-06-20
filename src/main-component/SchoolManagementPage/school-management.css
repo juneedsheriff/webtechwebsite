@@ -1,0 +1,387 @@
+/* School Management System — page-specific styles */
+
+.sms-page .wdev-intro__title,
+.sms-page .wdev-section-head__title--dark {
+  color: #0f172a;
+}
+
+/* Edu-Tech Stats */
+.sms-stats {
+  padding: 96px 0;
+  background: #f8fafc;
+}
+
+.sms-stats__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #64748b;
+  margin: 16px 0 0;
+}
+
+.sms-stats__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.sms-stats__item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 20px 24px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #e8edf4;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.sms-stats__bullet {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+}
+
+.sms-stats__item p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #334155;
+}
+
+/* Why Schools Need a Website */
+.sms-why {
+  padding: 96px 0;
+  background: #fff;
+}
+
+.sms-why__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #64748b;
+  margin: 16px 0 0;
+}
+
+.sms-why__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.sms-why-card {
+  padding: 32px 28px;
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e8edf4;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  text-align: center;
+}
+
+.sms-why-card:nth-child(4) {
+  grid-column: 1 / 2;
+  margin-left: auto;
+  margin-right: 12px;
+  max-width: calc(100% - 12px);
+}
+
+.sms-why-card:nth-child(5) {
+  grid-column: 2 / 3;
+  margin-left: 12px;
+  margin-right: auto;
+  max-width: calc(100% - 12px);
+}
+
+.sms-why-card__icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid #2563eb;
+  color: #2563eb;
+  background: rgba(37, 99, 235, 0.06);
+}
+
+.sms-why-card__icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.sms-why-card__title {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0f172a;
+  margin: 0 0 14px;
+}
+
+.sms-why-card__text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #64748b;
+  margin: 0;
+  text-align: left;
+}
+
+/* Deployment Types */
+.sms-deploy {
+  padding: 96px 0;
+  background: var(--wdev-navy-mid, #0a0e1e);
+}
+
+.sms-deploy__lead {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #94a3b8;
+  margin: 16px 0 0;
+}
+
+.sms-deploy__types {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.sms-deploy-card {
+  padding: 32px 28px;
+  border-radius: 16px;
+  background: var(--wdev-navy-card, #0d1225);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.sms-deploy-card__icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(37, 99, 235, 0.12);
+  color: #60a5fa;
+}
+
+.sms-deploy-card__icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.sms-deploy-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 10px;
+}
+
+.sms-deploy-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* Modules */
+.sms-modules {
+  padding: 96px 0;
+  background: #f8fafc;
+}
+
+.sms-modules__lead {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #64748b;
+  margin: 12px 0 0;
+}
+
+.sms-modules__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.sms-modules__tab {
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 1.5px solid #e2e8f0;
+  background: #fff;
+  color: #475569;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sms-modules__tab:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+.sms-modules__tab--active {
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
+}
+
+.sms-modules__panel {
+  background: #fff;
+  border-radius: 20px;
+  border: 1px solid #e8edf4;
+  box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
+  padding: 36px 32px;
+}
+
+.sms-modules__panel-head {
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.sms-modules__panel-head h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 10px;
+}
+
+.sms-modules__panel-head p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #64748b;
+  margin: 0;
+}
+
+.sms-modules__features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.sms-module-feature {
+  padding: 20px 22px;
+  border-radius: 14px;
+  background: #f8fafc;
+  border: 1px solid #e8edf4;
+}
+
+.sms-module-feature__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.sms-module-feature__icon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  color: #2563eb;
+}
+
+.sms-module-feature__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.sms-module-feature__desc {
+  margin-top: 0;
+}
+
+.sms-module-feature__desc {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #64748b;
+  margin: 0 0 10px;
+}
+
+.sms-module-feature__sub {
+  margin-top: 12px;
+}
+
+.sms-module-feature__sub h5 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #334155;
+  margin: 0 0 6px;
+}
+
+.sms-module-feature__list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.sms-module-feature__list li {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.sms-cta {
+  padding-bottom: 96px;
+}
+
+/* Responsive */
+@media (max-width: 1199px) {
+  .sms-why__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sms-why-card:nth-child(4),
+  .sms-why-card:nth-child(5) {
+    grid-column: auto;
+    margin: 0;
+    max-width: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .sms-stats,
+  .sms-why,
+  .sms-deploy,
+  .sms-modules {
+    padding: 72px 0;
+  }
+
+  .sms-why__grid,
+  .sms-deploy__types,
+  .sms-modules__features {
+    grid-template-columns: 1fr;
+  }
+
+  .sms-modules__panel {
+    padding: 24px 18px;
+  }
+
+  .sms-modules__tabs {
+    gap: 8px;
+  }
+
+  .sms-modules__tab {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
