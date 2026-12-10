@@ -35,7 +35,7 @@ const ContactPage: React.FC = () => {
                     <div className="form-heading text-center mb-30">
                       <h3 className="title">Ready to start your project?</h3>
                       <p className="sub-title clr-white">
-                        Call {CONTACT_PHONE} or email {CONTACT_EMAIL} — we&apos;ll respond promptly.
+                        Call {CONTACT_PHONE} or email  {CONTACT_EMAIL} — we&apos;ll respond promptly.
                       </p>
                     </div>
 

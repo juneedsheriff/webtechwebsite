@@ -2937,7 +2937,11 @@ body[data-aos-easing=ease] [data-aos] {
   -ms-border-radius: 50px;
   -o-border-radius: 50px;
   color: var(--color-white);
-  background: var(--gradient-brand); }
+  background: var(--gradient-brand);
+  isolation: isolate;
+  -webkit-transition: color 0.3s;
+  -o-transition: color 0.3s;
+  transition: color 0.3s; }
   .header-style--one .header-btn a::before {
     position: absolute;
     content: '';
@@ -2947,15 +2951,19 @@ body[data-aos-easing=ease] [data-aos] {
     bottom: 0;
     z-index: -1;
     transform: scaleY(0);
-    -webkit-transition: 0.3s;
-    -o-transition: 0.3s;
-    transition: 0.3s;
+    transform-origin: bottom;
+    -webkit-transition: transform 0.3s;
+    -o-transition: transform 0.3s;
+    transition: transform 0.3s;
     border-radius: 50px;
     -webkit-border-radius: 50px;
     -moz-border-radius: 50px;
     -ms-border-radius: 50px;
     -o-border-radius: 50px;
     background: var(--color-white); }
+  .header-style--one .header-btn a:hover {
+    color: var(--color-secondary);
+    background: transparent; }
   .header-style--one .header-btn a:hover::before {
     transform: scaleY(1); }
 .header-style--one .xb-header-area-sticky {
@@ -12770,6 +12778,17 @@ body .mfp-wrap .mfp-container .mfp-content .mfp-close:hover::before, body .mfp-w
 .header-style--three .header-btn a {
   background: var(--gradient-brand);
   color: var(--color-white);
+}
+
+.header-style--one .header-btn a:hover {
+  color: var(--color-secondary);
+  background: transparent;
+}
+
+.header-style--two .header-btn a:hover,
+.header-style--three .header-btn a:hover {
+  color: var(--color-secondary);
+  background: var(--color-white);
 }
 
 .mega_menu_wrapper .megamenu_widget ul {

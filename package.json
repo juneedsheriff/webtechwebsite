@@ -1,7 +1,7 @@
 {
   "name": "Webtech",
   "version": "0.1.0",
-  "homepage": "https://Webtech-react.netlify.app",
+  "homepage": ".",
   "private": true,
   "dependencies": {
     "@emotion/react": "^11.10.5",
@@ -41,7 +41,7 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build",
+    "build": "react-scripts build && node scripts/rewrite-build-paths.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

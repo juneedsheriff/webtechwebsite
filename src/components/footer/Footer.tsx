@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import {
   CONTACT_ADDRESS,
+  CONTACT_BRANCH_ADDRESS,
   CONTACT_EMAIL,
   CONTACT_PHONE,
   CONTACT_PHONE_TEL,
@@ -29,12 +30,11 @@ const footerColumns: FooterColumn[] = [
   {
     title: "What we do",
     links: [
-      { label: "Services", to: "/service" },
+     
       { label: "Web Development", to: "/web-development" },
       { label: "Ecommerce Solutions", to: "/e-commerce-development" },
       { label: "UI/UX Design", to: "/ui-ux-design" },
-      { label: "SEO Services", to: "/service" },
-    ],
+     ],
   },
   {
     title: "Who we are",
@@ -49,7 +49,7 @@ const footerColumns: FooterColumn[] = [
     title: "Quick links",
     links: [
       { label: "Portfolio", to: "/project" },
-      { label: "Blog", to: "/blog" },
+     
       { label: "Products", to: "/chat-bot" },
       { label: "Contact Us", to: "/contact" },
     ],
@@ -121,15 +121,27 @@ const Footer: React.FC = () => {
         </div>
 
         <div className="wt-footer__contact">
-          <div className="wt-footer__contact-item">
+          <div className="wt-footer__contact-item wt-footer__contact-item--addresses">
             <img src={locationIcon} alt="" aria-hidden="true" />
-            <span>{CONTACT_ADDRESS}</span>
+            <div className="wt-footer__addresses">
+              <p className="wt-footer__address-block">
+                <span className="wt-footer__address-label">Head Office</span>
+                <span>{CONTACT_ADDRESS}</span>
+              </p>
+             
+            </div>
           </div>
           <div className="wt-footer__contact-item">
-            <img src={emailIcon} alt="" aria-hidden="true" />
-            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          <p className="wt-footer__address-block">
+                <span className="wt-footer__address-label">Branch Office</span>
+                <span>{CONTACT_BRANCH_ADDRESS}</span>
+              </p>
           </div>
           <div className="wt-footer__contact-item">
+        <div>
+        <img src={emailIcon} alt="" aria-hidden="true" />
+        <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+        </div>
             <img src={callIcon} alt="" aria-hidden="true" />
             <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a>
           </div>

@@ -139,6 +139,27 @@
   color: #00d4ff;
 }
 
+.wt-footer__addresses {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wt-footer__address-block {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wt-footer__address-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #00d4ff;
+}
+
 .wt-footer__bottom {
   display: flex;
   align-items: center;

@@ -48,7 +48,6 @@ import {
   BarChart3,
   ScrollText,
   Calculator,
-  FileSearch,
   Users,
   CheckSquare,
   Percent,

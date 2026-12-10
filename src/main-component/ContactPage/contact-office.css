@@ -1,0 +1,53 @@
+.contact-office-card__img {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.contact-office-card__img a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.contact-office-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.contact-office-card__info-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+  color: var(--color-white);
+  font-family: var(--font-heading);
+}
+
+.contact-office-card__info-row img {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.contact-office-card__info-row a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-office-card__info-row a:hover {
+  color: #00d4ff;
+}
+
+@media (max-width: 767px) {
+  .contact-office-card__img {
+    height: 220px;
+  }
+}

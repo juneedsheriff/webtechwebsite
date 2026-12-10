@@ -1,0 +1,23 @@
+DirectoryIndex index.html
+Options -MultiViews
+<IfModule mod_mime.c>
+  AddType application/javascript .js
+  AddType text/css .css
+</IfModule>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Never rewrite real files or folders (JS, CSS, images)
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Never rewrite the static build output
+  RewriteRule ^assets/ - [L]
+  RewriteRule ^static/ - [L]
+  RewriteRule ^favicon/ - [L]
+
+  # SPA fallback
+  RewriteRule ^ index.html [L]
+</IfModule>

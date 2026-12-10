@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { featuredBlogPost } from "../../config/blogs";
 
 import iconCalendar from "../../images/icon/calendar-icon.svg";
 import iconUserGradient from "../../images/icon/user-gradient-icon.svg";
@@ -14,7 +15,7 @@ const ItemDetailsContent: React.FC = () => {
       <ul className="post_meta ul_li list-unstyled mb-25">
         <li>
           <Link to="/blog-details">
-            <span className="meta_label1">#ai tools tips</span>
+            <span className="meta_label1">#{featuredBlogPost.category}</span>
           </Link>
         </li>
 
@@ -23,21 +24,14 @@ const ItemDetailsContent: React.FC = () => {
             <span className="meta_icon">
               <img src={iconCalendar} alt="Calendar" />
             </span>
-            <span className="meta_label">Last Update: 02/12/2025</span>
+            <span className="meta_label">{featuredBlogPost.date}</span>
           </Link>
         </li>
       </ul>
 
-      <h2 className="details-content-title mb-15">
-        How our AI agency delivers next-gen <br /> automation tools to help
-        businesses.
-      </h2>
+      <h2 className="details-content-title mb-15">{featuredBlogPost.title}</h2>
 
-      <p className="mb-35">
-        Our AI agency builds next-gen automation tools that help businesses
-        streamline operations, reduce manual work, and improve overall
-        efficiency...
-      </p>
+      <p className="mb-35">{featuredBlogPost.excerpt}</p>
 
       {/* AUTHOR / META INFO */}
       <div className="post-meta-wrap">
@@ -50,7 +44,7 @@ const ItemDetailsContent: React.FC = () => {
                   <span className="meta_icon">
                     <img src={iconUserGradient} alt="User" />
                   </span>
-                  <span className="meta_label">by Madura</span>
+                  <span className="meta_label">by {featuredBlogPost.author}</span>
                 </Link>
               </li>
 

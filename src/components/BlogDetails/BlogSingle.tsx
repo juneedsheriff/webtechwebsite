@@ -1,135 +1,109 @@
 import React from "react";
-// ICONS
+import { Link } from "react-router-dom";
 import ItemDetailsContent from "./ItemDetailsContent";
 import CommentsArea from "./CommentsArea";
 import CommentForm from "./CommentForm";
 import NewsletterBox from "./NewsletterBox";
 import BlogSidebar from "../BlogSidebar/BlogSidebar";
-
-// IMAGE IMPORTS
-import blog08 from "../../images/blog/img08.jpg";
-import blog09 from "../../images/blog/img09.jpg";
-import blog10 from "../../images/blog/img10.jpg";
-import blog11 from "../../images/blog/img11.jpg";
-
-import avatar1 from "../../images/avatar/author-img.png";
 import RelatedBlog from "./RelatedBlog";
-import { Link } from "react-router-dom";
-
-
+import { featuredBlogPost, standardBlogPosts } from "../../config/blogs";
+import avatar1 from "../../images/avatar/author-img.png";
 
 const BlogDetailsSection: React.FC = () => {
   return (
     <section className="blog_details_section pt-70">
       <div className="container">
-
-        {/* MAIN IMAGE */}
         <div className="single-item-image mb-70">
-          <img src={blog08} alt="Blog" />
+          <img src={featuredBlogPost.image} alt={featuredBlogPost.title} />
         </div>
 
-        {/* HEADER META */}
         <ItemDetailsContent />
 
-        {/* CONTENT ROW */}
         <div className="row mt-none-30 g-0 align-items-start">
           <div className="col-lg-8 mt-30">
-
             <div className="blog_details_content">
-
-              {/* AUDIO BUTTON */}
-              <div className="post_audio">
-                <button className="audio_play_btn xb-border" type="button">
-                  <i className="fas fa-play"></i>
-                  <span className="time">6:24</span>
-                  <span>Listen to this article!</span>
-                </button>
-              </div>
-
-              {/* MAIN HEADING */}
               <h3 className="item_details_info_heading mb-35">
-                AI insights that turn complex data into <br /> clear, confident business actions.
+                Why your website is your most important business asset in 2025
               </h3>
 
               <div className="row mb-35 mt-none-30">
                 <div className="col-md-6 col-sm-6 mt-30">
                   <div className="single-item-image">
-                    <img src={blog09} alt="Blog" />
+                    <img src={standardBlogPosts[0].image} alt="Mobile app development" />
                   </div>
                 </div>
                 <div className="col-md-6 col-sm-6 mt-30">
                   <div className="single-item-image">
-                    <img src={blog10} alt="Blog" />
+                    <img src={standardBlogPosts[1].image} alt="E-commerce website" />
                   </div>
                 </div>
               </div>
 
               <p>
-                At our AI agency, we specialize in delivering next-generation automation tools that help businesses operate smarter, faster, and more efficiently. In today’s fast-paced digital environment, companies are constantly challenged to reduce manual workloads, cut costs, and make faster, data-driven decisions. Our intelligent automation solutions are designed to tackle these challenges head-on. From automating repetitive tasks and streamlining workflows to integrating predictive analytics and real-time data processing, our tools empower to transform how they function at every level.
+                In 2025, your website is often the first impression customers have of your
+                business. A well-designed site builds trust, communicates your value clearly,
+                and guides visitors toward action — whether that is a purchase, a booking, or a
+                contact inquiry. Businesses that invest in professional design see stronger
+                engagement, better conversion rates, and a more credible brand presence online.
               </p>
 
               <p className="mt-35">
-                We work closely with businesses to understand their unique pain points and develop tailored AI systems that not only solve immediate operational issues but also support long-term growth. Whether it’s optimizing back-office operations, enhancing customer service, or enabling faster decision-making, our AI-driven approach ensures that every tool we build brings measurable impact. By combining deep technical expertise with a focus.
+                Beyond aesthetics, a modern website must be fast, mobile-friendly, and easy to
+                navigate. Search engines reward sites that load quickly and deliver a smooth
+                experience across devices. Security, clear calls to action, and structured
+                content all play a role in turning casual visitors into loyal customers.
               </p>
 
-              {/* VIDEO EMBED */}
-              <div className="blog-details-video mt-75">
-                <iframe
-                  width="890"
-                  height="440"
-                  src="https://www.youtube.com/embed/HISRUrJsD08?si=_cI2X3hO3nluIWHV"
-                  title="YouTube video player"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  allowFullScreen
-                ></iframe>
-              </div>
-
               <h3 className="item_details_info_heading mb-20">
-                Automating repetitive tasks with intelligent.
+                Key elements of a high-performing business website
               </h3>
 
               <p className="mb-40">
-                Automating repetitive tasks with intelligent AI tools allows businesses to save time, reduce errors, and focus on higher-value work. Instead of relying on manual input for routine processes like data entry, report generation, or customer queries, intelligent automation uses machine learning and smart algorithms to handle them efficiently. These systems learn patterns, adapt to changes, and operate 24/7—ensuring consistency and speed. As a result, teams become more productive, workflows become more streamlined, and businesses can scale without increasing overhead.
+                A successful business website combines thoughtful design with practical
+                functionality. Clear navigation helps users find what they need without
+                frustration. Compelling copy explains your services and differentiators. Strong
+                visuals reinforce your brand identity. Together, these elements create a
+                digital storefront that works around the clock for your business.
               </p>
 
-              {/* IMAGE + LIST */}
               <div className="row mb-45 align-items-center mt-none-30">
                 <div className="col-md-6 mt-30">
-                  <img src={blog11} alt="Blog" className="single-item-image" />
+                  <img src={featuredBlogPost.image} alt="Web design" className="single-item-image" />
                 </div>
 
                 <div className="col-md-6 mt-30">
                   <ul className="iconlist_block">
-                    <li><span className="iconlist_text">Automated Task Detection.</span></li>
-                    <li><span className="iconlist_text">24/7 Autonomous Execution.</span></li>
-                    <li><span className="iconlist_text">Cross-Platform Integration.</span></li>
-                    <li><span className="iconlist_text">Parallel Task Processing.</span></li>
-                    <li><span className="iconlist_text">Instant Trigger Automation.</span></li>
-                    <li><span className="iconlist_text">Low-Code Setup.</span></li>
+                    <li><span className="iconlist_text">Mobile-responsive layout.</span></li>
+                    <li><span className="iconlist_text">Fast page load speeds.</span></li>
+                    <li><span className="iconlist_text">Clear calls to action.</span></li>
+                    <li><span className="iconlist_text">SEO-friendly structure.</span></li>
+                    <li><span className="iconlist_text">Secure hosting &amp; SSL.</span></li>
+                    <li><span className="iconlist_text">Easy content management.</span></li>
                   </ul>
                 </div>
               </div>
 
-              <h3 className="item_details_info_heading mb-25">3 reasons automation transforms tasks.</h3>
+              <h3 className="item_details_info_heading mb-25">3 reasons design drives business growth</h3>
 
               <ul className="iconlist_block numlist_block list-unstyled">
-                <li><span className="iconlist_text">1. Streamlining Routine Workflows.</span></li>
-                <li><span className="iconlist_text">2. Reducing Errors and Increasing Accuracy..</span></li>
-                <li><span className="iconlist_text">3. Enhancing Employee Productivity and Focus.</span></li>
+                <li><span className="iconlist_text">1. First impressions build trust instantly.</span></li>
+                <li><span className="iconlist_text">2. Good UX keeps visitors engaged longer.</span></li>
+                <li><span className="iconlist_text">3. A polished site supports higher conversions.</span></li>
               </ul>
 
-              {/* AUTHOR BLOCK */}
               <div className="post-block-wrap mb-50">
                 <div className="postabmin_block xb-border ul_li">
-
                   <div className="admin_image">
                     <img src={avatar1} alt="Author" />
                   </div>
 
                   <div className="admin_content">
-                    <h4 className="admin_name">Aiden Brooks</h4>
-                    <span className="admin_designation">Content Manager</span>
-                    <p>A content editor plays a pivotal role in shaping and refining digital content...</p>
+                    <h4 className="admin_name">{featuredBlogPost.author}</h4>
+                    <span className="admin_designation">Web Design Team</span>
+                    <p>
+                      We help businesses build websites that look professional, perform well,
+                      and convert visitors into customers.
+                    </p>
 
                     <ul className="social_icons_blocks list-unstyled ul_li">
                       <li><Link to="/blog-details"><i className="fab fa-facebook-f"></i></Link></li>
@@ -137,17 +111,15 @@ const BlogDetailsSection: React.FC = () => {
                       <li><Link to="/blog-details"><i className="fab fa-linkedin-in"></i></Link></li>
                     </ul>
                   </div>
-
                 </div>
               </div>
 
-              {/* TAGS + SOCIAL */}
               <div className="row mt-none-30">
                 <div className="col-md-6 mt-30">
                   <ul className="tags_block list-unstyled">
-                    <li><Link className="xb-border" to="/blog-details">AI Solutions</Link></li>
-                    <li><Link className="xb-border" to="/blog-details">Data Science</Link></li>
-                    <li><Link className="xb-border" to="/blog-details">SaaS</Link></li>
+                    <li><Link className="xb-border" to="/blog-details">Web Design</Link></li>
+                    <li><Link className="xb-border" to="/blog-details">Business</Link></li>
+                    <li><Link className="xb-border" to="/blog-details">UX</Link></li>
                   </ul>
                 </div>
 
@@ -162,21 +134,15 @@ const BlogDetailsSection: React.FC = () => {
                 </div>
               </div>
 
-              {/* COMMENTS AREA */}
               <CommentsArea />
-
-              {/* COMMENT FORM */}
               <CommentForm />
-
-              {/* SUBSCRIBE BOX */}
               <NewsletterBox />
             </div>
           </div>
           <BlogSidebar />
         </div>
 
-        <RelatedBlog/>
-
+        <RelatedBlog />
       </div>
     </section>
   );
