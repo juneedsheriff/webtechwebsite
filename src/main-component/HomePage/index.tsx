@@ -37,6 +37,7 @@ import {
   stats,
   testimonials,
 } from "./homeData";
+import { Btn, SectionHead } from "./ui";
 import "./home.css";
 
 const reasonIcons: Record<ReasonIcon, React.ReactNode> = {
@@ -47,34 +48,6 @@ const reasonIcons: Record<ReasonIcon, React.ReactNode> = {
   clock: <Clock size={22} />,
   target: <Target size={22} />,
 };
-
-const SectionHead: React.FC<{
-  eyebrow: string;
-  title: React.ReactNode;
-  text?: string;
-  center?: boolean;
-  action?: React.ReactNode;
-}> = ({ eyebrow, title, text, center, action }) => (
-  <div className={`wt-head ${center ? "wt-head--center" : ""}`}>
-    <div>
-      <span className="wt-eyebrow">{eyebrow}</span>
-      <h2 className="wt-h2">{title}</h2>
-      {text && <p className="wt-lead">{text}</p>}
-    </div>
-    {action}
-  </div>
-);
-
-const Btn: React.FC<{ to: string; children: React.ReactNode; ghost?: boolean }> = ({
-  to,
-  children,
-  ghost,
-}) => (
-  <Link className={`wt-btn ${ghost ? "wt-btn--ghost" : ""}`} to={to}>
-    <span>{children}</span>
-    <ArrowUpRight size={18} />
-  </Link>
-);
 
 /** Counts up once when scrolled into view. */
 const CountUp: React.FC<{ end: number; suffix: string }> = ({ end, suffix }) => {
