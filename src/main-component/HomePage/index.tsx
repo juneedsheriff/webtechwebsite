@@ -115,7 +115,7 @@ const HomePage: React.FC = () => {
                     </p>
                     <div className="wt-hero__actions">
                       <Btn to="/contact">Get started today</Btn>
-                      <Btn to="/project" ghost>
+                      <Btn to="/" ghost>
                         See our work
                       </Btn>
                     </div>
@@ -295,7 +295,7 @@ const HomePage: React.FC = () => {
                 />
                 <div className="wt-blog">
                   {blogPosts.map((post) => (
-                    <Link to="/blog-details" className="wt-card wt-post" key={post.id}>
+                    <Link to={`/blog-details?post=${post.slug}`} className="wt-card wt-post" key={post.id}>
                       <div className="wt-post__img">
                         <img src={post.image} alt={post.title} loading="lazy" />
                       </div>

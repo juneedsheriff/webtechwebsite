@@ -21,6 +21,19 @@ export const serviceLinks = [
   { name: "Data Analytics", path: "/data-analytics" },
 ];
 
+/** The 9 product pages, in menu order. */
+export const productLinks = [
+  { name: "School Management System", path: "/school-management-system" },
+  { name: "Hospital Management System", path: "/hospital-management-system" },
+  { name: "Food Delivery Website & App", path: "/food-delivery-website-app" },
+  { name: "Taxi Booking App", path: "/taxi-booking-app" },
+  { name: "Grocery Delivery App", path: "/grocery-delivery-app" },
+  { name: "University / College ERP", path: "/university-institution-college-erp" },
+  { name: "E-Commerce App", path: "/e-commerce-app" },
+  { name: "Online Exam Software", path: "/online-exam-software" },
+  { name: "HRM Software", path: "/hrm" },
+];
+
 export type HeroVariant = "split" | "reverse" | "centered" | "banner";
 export type ServicesVariant = "grid" | "bento" | "list" | "tabs";
 export type ProcessVariant = "line" | "vertical" | "cards";
@@ -53,6 +66,17 @@ export const serviceLayouts: Record<string, ServiceLayout> = {
   "/website-maintenance": { hero: "centered", services: "grid", process: "line", reasons: "split", accent: "cyan" },
   "/digital-marketing": { hero: "reverse", services: "list", process: "cards", reasons: "cards", accent: "pink" },
   "/data-analytics": { hero: "split", services: "tabs", process: "vertical", reasons: "cards", accent: "blue", flipOverview: true },
+
+  /* products (no hero photos: split/reverse show the modules panel, centred shows a strip) */
+  "/school-management-system": { hero: "split", services: "tabs", process: "line", reasons: "cards", accent: "cyan" },
+  "/hospital-management-system": { hero: "centered", services: "grid", process: "vertical", reasons: "split", accent: "blue", flipOverview: true },
+  "/food-delivery-website-app": { hero: "reverse", services: "bento", process: "cards", reasons: "numbers", accent: "pink" },
+  "/taxi-booking-app": { hero: "split", services: "list", process: "vertical", reasons: "cards", accent: "blue", flipOverview: true },
+  "/grocery-delivery-app": { hero: "centered", services: "bento", process: "line", reasons: "split", accent: "cyan" },
+  "/university-institution-college-erp": { hero: "reverse", services: "grid", process: "cards", reasons: "cards", accent: "blue" },
+  "/e-commerce-app": { hero: "split", services: "grid", process: "line", reasons: "numbers", accent: "pink", flipOverview: true },
+  "/online-exam-software": { hero: "centered", services: "tabs", process: "cards", reasons: "numbers", accent: "cyan" },
+  "/hrm": { hero: "reverse", services: "list", process: "line", reasons: "split", accent: "pink", flipOverview: true },
 };
 
 export const defaultLayout: ServiceLayout = {

@@ -58,7 +58,7 @@ export const mainNavigation: NavItem[] = [
   {
     id: 3,
     title: "Portfolio",
-    link: "/project",
+    link: "/",
   },
   {
     id: 4,
@@ -68,7 +68,7 @@ export const mainNavigation: NavItem[] = [
   {
     id: 5,
     title: "Products",
-    link: "/project",
+    link: "/",
     megaMenu: "products",
     submenu: [
       {

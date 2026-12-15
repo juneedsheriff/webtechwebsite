@@ -8,27 +8,19 @@ import {
   Gauge,
   Handshake,
   Layers,
-  Mail,
-  MapPin,
-  Phone,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
 import Header from "../../components/Header/Header";
 import Footer from "../../components/footer/Footer";
 import Scrollbar from "../../components/scrollbar/scrollbar";
-import ContactForm from "../../components/ContactFrom/ContactForm";
-import {
-  CONTACT_ADDRESS,
-  CONTACT_EMAIL,
-  CONTACT_PHONE,
-  CONTACT_PHONE_TEL,
-} from "../../config/contact";
+import ContactBlock from "./ContactBlock";
 import { Btn, SectionHead } from "../HomePage/ui";
 import {
   defaultLayout,
   serviceImages,
   serviceLayouts,
+  productLinks,
   serviceLinks,
   ServiceLayout,
 } from "./serviceLinks";
@@ -38,6 +30,19 @@ import "./service-page.css";
 
 const reasonIcons = [BadgeCheck, Gauge, ShieldCheck, Handshake, Layers, Sparkles];
 const pad = (n: number) => String(n).padStart(2, "0");
+
+const Features: React.FC<{ items?: string[] }> = ({ items }) =>
+  items && items.length > 0 ? (
+    <ul className="wt-svc-features">
+      {items.map((f) => (
+        <li key={f}>
+          <Check size={14} /> {f}
+        </li>
+      ))}
+    </ul>
+  ) : null;
+
+const isProduct = (data: ServicePageData) => data.kind === "products";
 
 /* =========================== Hero =========================== */
 
@@ -51,8 +56,8 @@ const HeroCopy: React.FC<{ data: ServicePageData; center?: boolean }> = ({ data,
     </h1>
     <p className="wt-hero__text">{data.hero.text}</p>
     <div className="wt-hero__actions">
-      <Btn to="/contact">Get a free quote</Btn>
-      <Btn to="/project" ghost>
+      <Btn to="/contact">{isProduct(data) ? "Request a demo" : "Get a free quote"}</Btn>
+      <Btn to="/" ghost>
         See our work
       </Btn>
     </div>
@@ -66,9 +71,9 @@ const HeroCopy: React.FC<{ data: ServicePageData; center?: boolean }> = ({ data,
   </div>
 );
 
-const IncludedPanel: React.FC<{ items: ServiceItem[] }> = ({ items }) => (
+const IncludedPanel: React.FC<{ items: ServiceItem[]; label: string }> = ({ items, label }) => (
   <div className="wt-card wt-svc-hero__panel">
-    <span className="wt-eyebrow">What's included</span>
+    <span className="wt-eyebrow">{label}</span>
     <ul>
       {items.slice(0, 5).map((s, i) => (
         <li key={s.title}>
@@ -80,11 +85,11 @@ const IncludedPanel: React.FC<{ items: ServiceItem[] }> = ({ items }) => (
   </div>
 );
 
-const Crumbs: React.FC<{ name: string }> = ({ name }) => (
+const Crumbs: React.FC<{ name: string; product?: boolean }> = ({ name, product }) => (
   <nav className="wt-crumbs" aria-label="Breadcrumb">
     <Link to="/">Home</Link>
     <span aria-hidden="true">/</span>
-    <Link to="/service">Services</Link>
+    {product ? <span>Products</span> : <Link to="/service">Services</Link>}
     <span aria-hidden="true">/</span>
     <span aria-current="page">{name}</span>
   </nav>
@@ -102,7 +107,7 @@ const Hero: React.FC<{ data: ServicePageData; layout: ServiceLayout; image?: str
       <section className="wt-hero wt-svc-hero wt-svc-hero--banner">
         <div className="wt-svc-hero__bg" style={{ backgroundImage: `url(${image})` }} />
         <div className="container">
-          <Crumbs name={data.name} />
+          <Crumbs name={data.name} product={isProduct(data)} />
           <HeroCopy data={data} />
         </div>
       </section>
@@ -113,7 +118,7 @@ const Hero: React.FC<{ data: ServicePageData; layout: ServiceLayout; image?: str
     return (
       <section className="wt-hero wt-svc-hero wt-svc-hero--centered">
         <div className="container">
-          <Crumbs name={data.name} />
+          <Crumbs name={data.name} product={isProduct(data)} />
           <HeroCopy data={data} center />
           {image ? (
             <div className="wt-svc-hero__wide">
@@ -137,7 +142,7 @@ const Hero: React.FC<{ data: ServicePageData; layout: ServiceLayout; image?: str
   return (
     <section className={`wt-hero wt-svc-hero ${variant === "reverse" ? "wt-svc-hero--reverse" : ""}`}>
       <div className="container">
-        <Crumbs name={data.name} />
+        <Crumbs name={data.name} product={isProduct(data)} />
         <div className="wt-hero__grid">
           <HeroCopy data={data} />
           {image ? (
@@ -145,7 +150,10 @@ const Hero: React.FC<{ data: ServicePageData; layout: ServiceLayout; image?: str
               <img src={image} alt={data.name} />
             </div>
           ) : (
-            <IncludedPanel items={data.services.items} />
+            <IncludedPanel
+              items={data.services.items}
+              label={isProduct(data) ? "Key modules" : "What's included"}
+            />
           )}
         </div>
       </div>
@@ -155,7 +163,7 @@ const Hero: React.FC<{ data: ServicePageData; layout: ServiceLayout; image?: str
 
 /* ========================= Services ========================= */
 
-const ServicesTabs: React.FC<{ items: ServiceItem[] }> = ({ items }) => {
+const ServicesTabs: React.FC<{ items: ServiceItem[]; product?: boolean }> = ({ items, product }) => {
   const [active, setActive] = useState(0);
   return (
     <div className="wt-svc-tabs">
@@ -185,8 +193,9 @@ const ServicesTabs: React.FC<{ items: ServiceItem[] }> = ({ items }) => {
             <span className="wt-svc-tabs__big">{pad(i + 1)}</span>
             <h3>{s.title}</h3>
             <p>{s.desc}</p>
+            <Features items={s.features} />
             <Link to="/contact" className="wt-svc-tabs__cta">
-              Discuss this service <ArrowUpRight size={16} />
+              Discuss this {product ? "module" : "service"} <ArrowUpRight size={16} />
             </Link>
           </div>
         ))}
@@ -200,7 +209,7 @@ const Services: React.FC<{ data: ServicePageData; layout: ServiceLayout }> = ({ 
   let body: React.ReactNode;
 
   if (layout.services === "tabs") {
-    body = <ServicesTabs items={services.items} />;
+    body = <ServicesTabs items={services.items} product={isProduct(data)} />;
   } else if (layout.services === "list") {
     body = (
       <ol className="wt-svc-list">
@@ -209,6 +218,7 @@ const Services: React.FC<{ data: ServicePageData; layout: ServiceLayout }> = ({ 
             <span className="wt-svc-list__num">{pad(i + 1)}</span>
             <h3>{s.title}</h3>
             <p>{s.desc}</p>
+            <Features items={s.features} />
           </li>
         ))}
       </ol>
@@ -221,6 +231,7 @@ const Services: React.FC<{ data: ServicePageData; layout: ServiceLayout }> = ({ 
             <span className="wt-svc-card__num">{pad(i + 1)}</span>
             <h3>{s.title}</h3>
             <p>{s.desc}</p>
+            <Features items={s.features} />
           </div>
         ))}
       </div>
@@ -230,8 +241,39 @@ const Services: React.FC<{ data: ServicePageData; layout: ServiceLayout }> = ({ 
   return (
     <section className="wt-section wt-section--tint">
       <div className="container">
-        <SectionHead eyebrow="What we offer" title={services.heading} text={services.text} />
+        <SectionHead
+          eyebrow={isProduct(data) ? "Core modules" : "What we offer"}
+          title={services.heading}
+          text={services.text}
+        />
         {body}
+      </div>
+    </section>
+  );
+};
+
+/* ========================== Apps ============================ */
+
+const Apps: React.FC<{ data: ServicePageData }> = ({ data }) => {
+  if (!data.apps || data.apps.items.length === 0) return null;
+  const { apps } = data;
+  return (
+    <section className="wt-section">
+      <div className="container">
+        <SectionHead center eyebrow="Apps & panels" title={apps.heading} text={apps.text} />
+        <div
+          className="wt-svc-apps"
+          style={{ "--cols": Math.min(apps.items.length, 4) } as React.CSSProperties}
+        >
+          {apps.items.map((a, i) => (
+            <div className="wt-card wt-svc-app" key={a.title}>
+              <span className="wt-svc-app__tag">{pad(i + 1)}</span>
+              <h3>{a.title}</h3>
+              <p>{a.desc}</p>
+              <Features items={a.features} />
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
@@ -393,7 +435,8 @@ const ServicePageTemplate: React.FC<{ data: ServicePageData }> = ({ data }) => {
   const { overview, tech, industries, faqs } = data;
   const layout = serviceLayouts[data.path] ?? defaultLayout;
   const heroImage = serviceImages[data.path];
-  const related = serviceLinks.filter((s) => s.path !== data.path);
+  const product = isProduct(data);
+  const related = (product ? productLinks : serviceLinks).filter((s) => s.path !== data.path);
 
   useEffect(() => {
     document.title = data.metaTitle;
@@ -436,6 +479,7 @@ const ServicePageTemplate: React.FC<{ data: ServicePageData }> = ({ data }) => {
             </section>
 
             <Services data={data} layout={layout} />
+            <Apps data={data} />
             <Process data={data} layout={layout} />
             <Reasons data={data} layout={layout} />
 
@@ -498,8 +542,8 @@ const ServicePageTemplate: React.FC<{ data: ServicePageData }> = ({ data }) => {
               <div className="container">
                 <SectionHead
                   eyebrow="Explore more"
-                  title="Other services"
-                  action={<Btn to="/service" ghost>All services</Btn>}
+                  title={product ? "Other products" : "Other services"}
+                  action={product ? undefined : <Btn to="/service" ghost>All services</Btn>}
                 />
                 <div className="wt-svc-related__grid">
                   {related.map((s) => (
@@ -512,38 +556,18 @@ const ServicePageTemplate: React.FC<{ data: ServicePageData }> = ({ data }) => {
               </div>
             </section>
 
-            {/* ---------- Contact ---------- */}
-            <section className="wt-section wt-contact">
-              <div className="container">
-                <div className="wt-contact__grid">
-                  <div className="wt-contact__copy">
-                    <span className="wt-eyebrow">Let's talk</span>
-                    <h2 className="wt-h2">Planning a {data.name.toLowerCase()} project?</h2>
-                    <p className="wt-lead">
-                      Tell us what you need. We'll reply promptly with ideas, a timeline and a
-                      clear quote.
-                    </p>
-                    <ul className="wt-contact__list">
-                      <li>
-                        <Phone size={20} />
-                        <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE}</a>
-                      </li>
-                      <li>
-                        <Mail size={20} />
-                        <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-                      </li>
-                      <li>
-                        <MapPin size={20} />
-                        <span>{CONTACT_ADDRESS}</span>
-                      </li>
-                    </ul>
-                  </div>
-                  <div className="xb-contact-form xb-border wt-contact__form">
-                    <ContactForm />
-                  </div>
-                </div>
-              </div>
-            </section>
+            <ContactBlock
+              title={
+                product
+                  ? `See the ${data.name} in action`
+                  : `Planning a ${data.name.toLowerCase()} project?`
+              }
+              text={
+                product
+                  ? "Book a free demo. We'll walk you through the modules and tailor them to your workflow."
+                  : "Tell us what you need. We'll reply promptly with ideas, a timeline and a clear quote."
+              }
+            />
           </main>
           <Footer />
           <Scrollbar />

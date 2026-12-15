@@ -22,7 +22,7 @@ const HmsPageHero: React.FC = () => {
         >
           <Link to="/">Home</Link>
           <span className="wdev-breadcrumb__sep" aria-hidden="true">/</span>
-          <Link to="/project">Products</Link>
+          <Link to="/">Products</Link>
         </motion.nav>
 
         <motion.h1
@@ -54,7 +54,7 @@ const HmsPageHero: React.FC = () => {
             Request a Demo
             <ArrowIcon />
           </Link>
-          <Link to="/project" className="wdev-btn wdev-btn--ghost">
+          <Link to="/" className="wdev-btn wdev-btn--ghost">
             View All Products
             <ArrowIcon />
           </Link>

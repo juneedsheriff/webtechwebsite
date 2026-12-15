@@ -54,7 +54,7 @@ const WdevPageHero: React.FC = () => {
             Get Free Consultation
             <ArrowIcon />
           </Link>
-          <Link to="/project" className="wdev-btn wdev-btn--ghost">
+          <Link to="/" className="wdev-btn wdev-btn--ghost">
             Explore Our Work
             <ArrowIcon />
           </Link>

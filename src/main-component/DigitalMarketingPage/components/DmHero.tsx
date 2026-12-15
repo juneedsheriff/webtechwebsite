@@ -50,7 +50,7 @@ const DmHero: React.FC = () => (
             Get Free Strategy Call
             <ArrowIcon />
           </Link>
-          <Link className="dm-btn dm-btn--ghost" to="/project">
+          <Link className="dm-btn dm-btn--ghost" to="/">
             View Case Studies
             <ArrowIcon />
           </Link>

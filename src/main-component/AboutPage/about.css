@@ -1,0 +1,153 @@
+/* About page — builds on home.css + service-page.css, scoped to .wt-about */
+
+.wt-about-hero__media {
+  position: relative;
+  height: 460px;
+}
+.wt-about-hero__img {
+  position: absolute;
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--wt-line);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+  background: var(--wt-bg-alt);
+}
+.wt-about-hero__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.wt-about-hero__img figcaption {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(10, 15, 36, 0.8);
+  backdrop-filter: blur(6px);
+}
+.wt-about-hero__img--a figcaption {
+  top: 12px;
+  bottom: auto;
+}
+.wt-about-hero__img--a {
+  top: 0;
+  right: 0;
+  width: 70%;
+  height: 76%;
+}
+.wt-about-hero__img--b {
+  left: 0;
+  bottom: 0;
+  width: 54%;
+  height: 50%;
+  border: 6px solid var(--wt-bg);
+}
+
+.wt-about-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.wt-about-pillar {
+  padding: 34px 30px;
+}
+.wt-about-pillar h3 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+.wt-about-pillar p {
+  color: var(--wt-body);
+  line-height: 1.65;
+}
+
+.wt-about-mv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+.wt-about-mv__card {
+  padding: 44px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(70% 90% at 0% 100%, rgba(34, 176, 217, 0.16), transparent 70%),
+    var(--wt-surface);
+}
+.wt-about-mv__card--alt {
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgba(226, 69, 127, 0.16), transparent 70%),
+    var(--wt-surface);
+}
+.wt-about-mv__card--alt .wt-eyebrow {
+  color: #f07aa5;
+}
+.wt-about-mv__card p {
+  font-size: clamp(20px, 2vw, 26px);
+  line-height: 1.45;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #fff;
+}
+
+.wt-about-team {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.wt-about-member {
+  padding: 32px 24px;
+  text-align: center;
+}
+.wt-about-member__avatar {
+  display: inline-grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--wt-grad-cool);
+  box-shadow: 0 0 0 6px rgba(34, 176, 217, 0.12);
+}
+.wt-about-member__avatar.is-warm {
+  background: var(--wt-grad-warm);
+  box-shadow: 0 0 0 6px rgba(226, 69, 127, 0.12);
+}
+.wt-about-member h3 {
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+.wt-about-member span:last-child {
+  color: var(--wt-muted);
+  font-size: 15px;
+}
+
+@media (max-width: 991px) {
+  .wt-about-pillars,
+  .wt-about-mv {
+    grid-template-columns: 1fr;
+  }
+  .wt-about-team {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .wt-about-hero__media {
+    height: 380px;
+    max-width: 560px;
+  }
+}
+@media (max-width: 575px) {
+  .wt-about-hero__media {
+    height: 300px;
+  }
+  .wt-about-mv__card {
+    padding: 30px 24px;
+  }
+}

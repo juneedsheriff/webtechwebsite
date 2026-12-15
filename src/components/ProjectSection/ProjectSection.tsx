@@ -86,7 +86,7 @@ const ProjectSection: React.FC = () => {
             Projects we built for our valued clients
           </h2>
           <div className="xb-heading-btn d-inline">
-            <Link className="thm-btn agency-btn" to="/project">
+            <Link className="thm-btn agency-btn" to="/">
               <span className="text">view more projects</span>
               <span className="arrow">
                 <span className="arrow-icon">
@@ -241,7 +241,7 @@ const ProjectSection: React.FC = () => {
                       </ul>
                     </div>
                     <div className="xb-item---btn mt-70">
-                      <Link className="thm-btn agency-btn" to="/project-details">
+                      <Link className="thm-btn agency-btn" to="/">
                         <span className="text">read more</span>
                         <span className="arrow">
                           <span className="arrow-icon">

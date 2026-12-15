@@ -1,5 +1,5 @@
 import React from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import WowInit from "../../components/wowInit/wowInit";
 
 // ✅ Home Pages
@@ -29,11 +29,6 @@ import TaxiBookingPage from "../TaxiBookingPage/TaxiBookingPage";
 import WebsiteMaintenancePage from "../WebsiteMaintenancePage/WebsiteMaintenancePage";
 import DigitalMarketingPage from "../DigitalMarketingPage/DigitalMarketingPage";
 import DataAnalyticsPage from "../DataAnalyticsPage/DataAnalyticsPage";
-import CareerSection from "../CareerSection/CareerSection";
-import CareerDetails from "../CareerDetails/CareerDetails";
-import ProjectPage from "../ProjectPage/ProjectPage";
-import ProjectDetails from "../ProjectDetails/ProjectDetails";
-import TeamPage from "../TeamPage/TeamPage";
 import ScrollToTop from "./ScrollToTop";
 import BlogPage from "../BlogPage/BlogPage";
 import BlogDetails from "../BlogDetails/BlogDetails";
@@ -86,11 +81,8 @@ const AllRoute: React.FC = () => {
           />
           <Route path="/digital-marketing" element={<DigitalMarketingPage />} />
           <Route path="/data-analytics" element={<DataAnalyticsPage />} />
-          <Route path="/career" element={<CareerSection />} />
-          <Route path="/career-details" element={<CareerDetails />} />
-          <Route path="/project" element={<ProjectPage />} />
-          <Route path="/project-details" element={<ProjectDetails />} />
-          <Route path="/team" element={<TeamPage />} />
+          <Route path="/project" element={<Navigate to="/" replace />} />
+          <Route path="/project-details" element={<Navigate to="/" replace />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog-details" element={<BlogDetails />} />
           <Route path="/contact" element={<ContactPage />} />

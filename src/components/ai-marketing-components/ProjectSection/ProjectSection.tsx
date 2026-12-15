@@ -54,7 +54,7 @@ const ProjectSection: React.FC = () => {
 
             {/* Project 1 */}
             <div className="ai-project-item des-portfolio-panel pos-rel not-hide-cursor mb-30" data-cursor="View<br>Demo">
-              <Link className="cursor-hide" to="/project-details">
+              <Link className="cursor-hide" to="/">
                 <div className="ai-portfolio-thumb">
                   <img src={img1} alt="GROK" />
                 </div>
@@ -65,7 +65,7 @@ const ProjectSection: React.FC = () => {
                 <span className="content">
                   <span>Challenge:</span> GROK needed to improve its digital outreach and maximize audience engagement for product launches.
                 </span>
-                <Link className="ai-marketing-btn" to="/project">
+                <Link className="ai-marketing-btn" to="/">
                   <span className="arrow"><ArrowIcon /></span>
                   Read Full Case Study
                 </Link>
@@ -77,7 +77,7 @@ const ProjectSection: React.FC = () => {
 
             {/* Project 2 */}
             <div className="ai-project-item des-portfolio-panel pos-rel not-hide-cursor mb-30" data-cursor="View<br>Demo">
-              <Link className="cursor-hide" to="/project-details">
+              <Link className="cursor-hide" to="/">
                 <div className="ai-portfolio-thumb">
                   <img src={img2} alt="Dummy Shoes Company" />
                 </div>
@@ -86,7 +86,7 @@ const ProjectSection: React.FC = () => {
 
               <div className="ai-project-content ul_li_between">
                 <p className="content"><span>Challenge:</span> Stand out in a competitive e-commerce market.</p>
-                <Link className="ai-marketing-btn" to="/project">
+                <Link className="ai-marketing-btn" to="/">
                   <span className="arrow"><ArrowIcon /></span>
                   Read Full Case Study
                 </Link>
@@ -98,7 +98,7 @@ const ProjectSection: React.FC = () => {
 
             {/* Project 3 */}
             <div className="ai-project-item des-portfolio-panel pos-rel not-hide-cursor mb-30" data-cursor="View<br>Demo">
-              <Link className="cursor-hide" to="/project-details">
+              <Link className="cursor-hide" to="/">
                 <div className="ai-portfolio-thumb">
                   <img src={img3} alt="Perfume Brand" />
                 </div>
@@ -107,7 +107,7 @@ const ProjectSection: React.FC = () => {
 
               <div className="ai-project-content ul_li_between">
                 <p className="content"><span>Challenge:</span> Expand digital footprint while maintaining luxury appeal.</p>
-                <Link className="ai-marketing-btn" to="/project">
+                <Link className="ai-marketing-btn" to="/">
                   <span className="arrow"><ArrowIcon /></span>
                   Read Full Case Study
                 </Link>
@@ -119,7 +119,7 @@ const ProjectSection: React.FC = () => {
 
             {/* Project 4 */}
             <div className="ai-project-item des-portfolio-panel pos-rel not-hide-cursor" data-cursor="View<br>Demo">
-              <Link className="cursor-hide" to="/project-details">
+              <Link className="cursor-hide" to="/">
                 <div className="ai-portfolio-thumb">
                   <img src={img4} alt="IBM" />
                 </div>
@@ -128,7 +128,7 @@ const ProjectSection: React.FC = () => {
 
               <div className="ai-project-content ul_li_between">
                 <p className="content"><span>Challenge:</span> IBM needed to understand enterprise customer behavior.</p>
-                <Link className="ai-marketing-btn" to="/project">
+                <Link className="ai-marketing-btn" to="/">
                   <span className="arrow"><ArrowIcon /></span>
                   <span className="text">
                     <span>Read Full Case Study</span>

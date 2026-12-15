@@ -5,6 +5,8 @@
 export interface ServiceItem {
   title: string;
   desc: string;
+  /** Optional short feature bullets (≤ 6, ≤ 6 words each). Used by product modules. */
+  features?: string[];
 }
 
 export interface ServicePageData {
@@ -35,7 +37,20 @@ export interface ServicePageData {
     points: string[];
   };
 
-  /** Offerings grid. 4–9 items. */
+  /** "services" pages vs "products" pages (breadcrumb + related links). Default "services". */
+  kind?: "services" | "products";
+
+  /**
+   * Products only: the apps / panels / user roles the product ships with
+   * (e.g. Customer app, Admin panel, Driver app). 2–4 items, each with features.
+   */
+  apps?: {
+    heading: string;
+    text?: string;
+    items: ServiceItem[];
+  };
+
+  /** Offerings grid (for products: core modules). 4–9 items. */
   services: {
     heading: string;
     text?: string;

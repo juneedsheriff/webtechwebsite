@@ -50,7 +50,7 @@ const DaHero: React.FC = () => (
             Get Free Consultation
             <ArrowIcon />
           </Link>
-          <Link className="da-btn da-btn--ghost" to="/project">
+          <Link className="da-btn da-btn--ghost" to="/">
             View Case Studies
             <ArrowIcon />
           </Link>

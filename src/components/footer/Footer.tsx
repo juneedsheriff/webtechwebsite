@@ -40,15 +40,13 @@ const footerColumns: FooterColumn[] = [
     title: "Who we are",
     links: [
       { label: "About Us", to: "/about" },
-      { label: "Our Team", to: "/team" },
-      { label: "Careers", to: "/career" },
       { label: "Testimonials", to: "/about" },
     ],
   },
   {
     title: "Quick links",
     links: [
-      { label: "Portfolio", to: "/project" },
+      { label: "Portfolio", to: "/" },
      
       { label: "Products", to: "/chat-bot" },
       { label: "Contact Us", to: "/contact" },
